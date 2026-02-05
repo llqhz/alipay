@@ -1,3 +1,23 @@
+## NOTE
+### note:
+this repository is a fork from https://github.com/smartwalle/alipay, and add support for golang 1.12,
+origin repository please visit https://github.com/smartwalle/alipay
+
+
+### change
+change context:
+- user: llqhz
+- date: 2026-02-04
+- add support for golang 1.12
+
+change content: (fix to support golang 1.12)
+1. remove any
+2. remove pkcs12
+3. change PrivateKey and PublicKey interface
+
+the flowing content is from the origin repository: https://github.com/smartwalle/alipay
+<br><br><br>
+
 AliPay SDK for Golang
 
 ## 安装

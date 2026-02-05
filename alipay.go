@@ -18,7 +18,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/smartwalle/ncrypto"
+	"github.com/llqhz/ncrypto"
 	"github.com/smartwalle/ngx"
 	"github.com/smartwalle/nsign"
 )
