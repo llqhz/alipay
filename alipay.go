@@ -19,7 +19,7 @@ import (
 	"time"
 
 	"github.com/llqhz/ncrypto"
-	"github.com/smartwalle/ngx"
+	"github.com/llqhz/ngx"
 	"github.com/smartwalle/nsign"
 )
 
